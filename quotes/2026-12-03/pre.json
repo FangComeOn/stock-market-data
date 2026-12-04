@@ -5,18 +5,18 @@
   },
   "data_origin": "validated_sqlite_cache",
   "database_status": "ok",
-  "generated_at": "2026-12-04T08:23:02.518278+08:00",
+  "generated_at": "2026-12-04T08:25:03.215519+08:00",
   "schema_version": "1.0.0",
   "session": "pre",
   "simulation": false,
   "source_status": [
     {
-      "checked_at": "2026-12-04T08:23:01.737261+08:00",
+      "checked_at": "2026-12-04T08:25:01.730870+08:00",
       "source": "sina",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-04T08:23:01.737261+08:00",
+      "checked_at": "2026-12-04T08:25:01.730870+08:00",
       "source": "tencent",
       "status": "ok"
     }
