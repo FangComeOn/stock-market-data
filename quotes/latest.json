@@ -5,18 +5,18 @@
   },
   "data_origin": "validated_sqlite_cache",
   "database_status": "ok",
-  "generated_at": "2026-12-15T08:27:03.054204+08:00",
+  "generated_at": "2026-12-15T10:32:02.549561+08:00",
   "schema_version": "1.0.0",
-  "session": "pre",
+  "session": "intraday",
   "simulation": false,
   "source_status": [
     {
-      "checked_at": "2026-12-15T08:27:01.754774+08:00",
+      "checked_at": "2026-12-15T10:32:01.742216+08:00",
       "source": "sina",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-15T08:27:01.754774+08:00",
+      "checked_at": "2026-12-15T10:32:01.742216+08:00",
       "source": "tencent",
       "status": "ok"
     }
@@ -24,135 +24,135 @@
   "status": "ok",
   "stocks": [
     {
-      "asof": "2026-12-14T16:15:00+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:32:00+08:00",
+      "is_realtime": true,
       "name": "三花智控",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "1.65",
-      "price": "33.96",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "1.24",
+      "price": "34.38",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "002050.SZ",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-14T16:14:54+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:32:00+08:00",
+      "is_realtime": true,
       "name": "双环传动",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "3.86",
-      "price": "43.87",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "0.84",
+      "price": "44.24",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "002472.SZ",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-14T16:14:39+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:31:57+08:00",
+      "is_realtime": true,
       "name": "深信服",
       "observe_only": true,
       "official_close_verified": false,
-      "pct": "-0.99",
-      "price": "136.64",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "1.76",
+      "price": "139.04",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "300454.SZ",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-14T16:14:33+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:31:57+08:00",
+      "is_realtime": true,
       "name": "爱美客",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "0.59",
-      "price": "89.26",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "0.20",
+      "price": "89.44",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "300896.SZ",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-14T16:14:43+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:32:00+08:00",
+      "is_realtime": true,
       "name": "雅戈尔",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "5.26",
-      "price": "9.80",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "0.61",
+      "price": "9.86",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "600177.SH",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-14T16:14:59+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:31:58+08:00",
+      "is_realtime": true,
       "name": "长江电力",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-0.13",
-      "price": "30.60",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "0.75",
+      "price": "30.83",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "600900.SH",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-14T16:14:56+08:00",
-      "is_realtime": false,
+      "asof": "2026-12-15T10:31:58+08:00",
+      "is_realtime": true,
       "name": "绿的谐波",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-2.48",
-      "price": "287.83",
-      "quote_status": "AFTER_CLOSE_SNAPSHOT",
+      "pct": "4.16",
+      "price": "299.80",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "688017.SH",
       "validation_reasons": [
-        "双源收盘快照，非交易所官方收盘核验"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     }
   ],
-  "trading_date": "2026-12-14",
+  "trading_date": "2026-12-15",
   "warnings": [
     "仅公开七股已验证行情；发布前已确认最近10分钟独立collect采集。",
-    "非实时收盘快照；generated_at不是报价时间；未标记官方核验时不代表正式收盘认证。"
+    "盘中双源严格核验；行情最多10分钟；11:30–11:40午休检查快照非实时；generated_at不是报价时间。"
   ]
 }
