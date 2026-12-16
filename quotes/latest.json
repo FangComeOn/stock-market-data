@@ -5,18 +5,18 @@
   },
   "data_origin": "validated_sqlite_cache",
   "database_status": "ok",
-  "generated_at": "2026-12-16T08:23:02.537937+08:00",
+  "generated_at": "2026-12-16T08:25:02.463485+08:00",
   "schema_version": "1.0.0",
   "session": "pre",
   "simulation": false,
   "source_status": [
     {
-      "checked_at": "2026-12-16T08:23:01.737272+08:00",
+      "checked_at": "2026-12-16T08:25:01.734637+08:00",
       "source": "sina",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-16T08:23:01.737272+08:00",
+      "checked_at": "2026-12-16T08:25:01.734637+08:00",
       "source": "tencent",
       "status": "ok"
     }
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "asof": "2026-12-15T16:14:09+08:00",
+      "asof": "2026-12-15T16:15:00+08:00",
       "is_realtime": false,
       "name": "双环传动",
       "observe_only": false,
