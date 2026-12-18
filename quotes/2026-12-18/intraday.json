@@ -5,18 +5,18 @@
   },
   "data_origin": "validated_sqlite_cache",
   "database_status": "ok",
-  "generated_at": "2026-12-18T09:32:02.515512+08:00",
+  "generated_at": "2026-12-18T10:32:02.510876+08:00",
   "schema_version": "1.0.0",
   "session": "intraday",
   "simulation": false,
   "source_status": [
     {
-      "checked_at": "2026-12-18T09:32:01.735634+08:00",
+      "checked_at": "2026-12-18T10:32:01.745390+08:00",
       "source": "sina",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-18T09:32:01.735634+08:00",
+      "checked_at": "2026-12-18T10:32:01.745390+08:00",
       "source": "tencent",
       "status": "ok"
     }
@@ -24,49 +24,49 @@
   "status": "ok",
   "stocks": [
     {
-      "asof": "2026-12-18T09:31:57+08:00",
+      "asof": "2026-12-18T10:32:00+08:00",
       "is_realtime": true,
       "name": "三花智控",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "0.79",
-      "price": "35.80",
-      "quote_status": "SOURCE_MINOR_DIFF",
+      "pct": "-0.96",
+      "price": "35.18",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "002050.SZ",
       "validation_reasons": [
-        "双源存在允许范围内的轻微差异，采用腾讯报价"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-18T09:31:57+08:00",
+      "asof": "2026-12-18T10:32:00+08:00",
       "is_realtime": true,
       "name": "双环传动",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "0.41",
-      "price": "49.36",
-      "quote_status": "SOURCE_MINOR_DIFF",
+      "pct": "0.35",
+      "price": "49.33",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "002472.SZ",
       "validation_reasons": [
-        "双源存在允许范围内的轻微差异，采用腾讯报价"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-18T09:31:57+08:00",
+      "asof": "2026-12-18T10:31:57+08:00",
       "is_realtime": true,
       "name": "深信服",
       "observe_only": true,
       "official_close_verified": false,
-      "pct": "-0.37",
-      "price": "143.42",
+      "pct": "-0.16",
+      "price": "143.72",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
@@ -78,13 +78,13 @@
       ]
     },
     {
-      "asof": "2026-12-18T09:31:57+08:00",
+      "asof": "2026-12-18T10:31:57+08:00",
       "is_realtime": true,
       "name": "爱美客",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "0.67",
-      "price": "86.00",
+      "pct": "-0.46",
+      "price": "85.04",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
@@ -96,13 +96,13 @@
       ]
     },
     {
-      "asof": "2026-12-18T09:31:58+08:00",
+      "asof": "2026-12-18T10:31:58+08:00",
       "is_realtime": true,
       "name": "雅戈尔",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-0.62",
-      "price": "9.55",
+      "pct": "0.42",
+      "price": "9.65",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
@@ -114,39 +114,39 @@
       ]
     },
     {
-      "asof": "2026-12-18T09:31:58+08:00",
+      "asof": "2026-12-18T10:31:58+08:00",
       "is_realtime": true,
       "name": "长江电力",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-0.49",
-      "price": "30.22",
-      "quote_status": "INTRADAY_VALID",
+      "pct": "-0.33",
+      "price": "30.27",
+      "quote_status": "SOURCE_MINOR_DIFF",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "600900.SH",
       "validation_reasons": [
-        "盘中双源已验证缓存，重新检查新鲜度通过"
+        "双源存在允许范围内的轻微差异，采用腾讯报价"
       ]
     },
     {
-      "asof": "2026-12-18T09:31:57+08:00",
+      "asof": "2026-12-18T10:31:57+08:00",
       "is_realtime": true,
       "name": "绿的谐波",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "1.01",
-      "price": "302.20",
-      "quote_status": "INTRADAY_VALID",
+      "pct": "0.30",
+      "price": "300.10",
+      "quote_status": "SOURCE_MINOR_DIFF",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "688017.SH",
       "validation_reasons": [
-        "盘中双源已验证缓存，重新检查新鲜度通过"
+        "双源存在允许范围内的轻微差异，采用腾讯报价"
       ]
     }
   ],
