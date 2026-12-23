@@ -5,18 +5,18 @@
   },
   "data_origin": "validated_sqlite_cache",
   "database_status": "ok",
-  "generated_at": "2026-12-23T11:29:02.492884+08:00",
+  "generated_at": "2026-12-23T13:32:02.511916+08:00",
   "schema_version": "1.0.0",
   "session": "intraday",
   "simulation": false,
   "source_status": [
     {
-      "checked_at": "2026-12-23T11:29:01.739067+08:00",
+      "checked_at": "2026-12-23T13:32:01.758023+08:00",
       "source": "sina",
       "status": "ok"
     },
     {
-      "checked_at": "2026-12-23T11:29:01.739067+08:00",
+      "checked_at": "2026-12-23T13:32:01.758023+08:00",
       "source": "tencent",
       "status": "ok"
     }
@@ -24,67 +24,67 @@
   "status": "ok",
   "stocks": [
     {
-      "asof": "2026-12-23T11:29:00+08:00",
+      "asof": "2026-12-23T13:31:57+08:00",
       "is_realtime": true,
       "name": "三花智控",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-1.98",
-      "price": "34.58",
-      "quote_status": "INTRADAY_VALID",
+      "pct": "-2.78",
+      "price": "34.30",
+      "quote_status": "SOURCE_MINOR_DIFF",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "002050.SZ",
       "validation_reasons": [
-        "盘中双源已验证缓存，重新检查新鲜度通过"
+        "双源存在允许范围内的轻微差异，采用腾讯报价"
       ]
     },
     {
-      "asof": "2026-12-23T11:29:00+08:00",
+      "asof": "2026-12-23T13:31:57+08:00",
       "is_realtime": true,
       "name": "双环传动",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-0.74",
-      "price": "52.11",
-      "quote_status": "INTRADAY_VALID",
+      "pct": "-1.33",
+      "price": "51.80",
+      "quote_status": "SOURCE_MINOR_DIFF",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "002472.SZ",
       "validation_reasons": [
-        "盘中双源已验证缓存，重新检查新鲜度通过"
+        "双源存在允许范围内的轻微差异，采用腾讯报价"
       ]
     },
     {
-      "asof": "2026-12-23T11:28:57+08:00",
+      "asof": "2026-12-23T13:31:57+08:00",
       "is_realtime": true,
       "name": "深信服",
       "observe_only": true,
       "official_close_verified": false,
-      "pct": "-1.03",
-      "price": "152.96",
-      "quote_status": "SOURCE_MINOR_DIFF",
+      "pct": "-2.23",
+      "price": "151.11",
+      "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
         "tencent"
       ],
       "symbol": "300454.SZ",
       "validation_reasons": [
-        "双源存在允许范围内的轻微差异，采用腾讯报价"
+        "盘中双源已验证缓存，重新检查新鲜度通过"
       ]
     },
     {
-      "asof": "2026-12-23T11:28:54+08:00",
+      "asof": "2026-12-23T13:31:57+08:00",
       "is_realtime": true,
       "name": "爱美客",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-1.00",
-      "price": "82.81",
+      "pct": "-1.34",
+      "price": "82.53",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
@@ -96,13 +96,13 @@
       ]
     },
     {
-      "asof": "2026-12-23T11:28:59+08:00",
+      "asof": "2026-12-23T13:31:59+08:00",
       "is_realtime": true,
       "name": "雅戈尔",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "0.54",
-      "price": "9.33",
+      "pct": "0.75",
+      "price": "9.35",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
@@ -114,13 +114,13 @@
       ]
     },
     {
-      "asof": "2026-12-23T11:28:58+08:00",
+      "asof": "2026-12-23T13:31:58+08:00",
       "is_realtime": true,
       "name": "长江电力",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "0.20",
-      "price": "30.60",
+      "pct": "0.23",
+      "price": "30.61",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
@@ -132,13 +132,13 @@
       ]
     },
     {
-      "asof": "2026-12-23T11:29:00+08:00",
+      "asof": "2026-12-23T13:32:00+08:00",
       "is_realtime": true,
       "name": "绿的谐波",
       "observe_only": false,
       "official_close_verified": false,
-      "pct": "-2.12",
-      "price": "299.20",
+      "pct": "-3.13",
+      "price": "296.10",
       "quote_status": "INTRADAY_VALID",
       "sources": [
         "sina",
